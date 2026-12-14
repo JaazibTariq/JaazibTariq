@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://www.jaazibtariq.com"><img src="https://img.shields.io/badge/jaazibtariq.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a> <a href="https://www.linkedin.com/in/jaazibtariq/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:jtariq@uwaterloo.ca"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://komarev.com/ghpvc/?username=JaazibTariq&style=for-the-badge&color=58A6FF&label=Visitors" alt="Profile views" />
+<a href="https://www.jaazibtariq.com"><img src="https://img.shields.io/badge/jaazibtariq.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a> <a href="https://www.linkedin.com/in/jaazib/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:jtariq@uwaterloo.ca"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://komarev.com/ghpvc/?username=JaazibTariq&style=for-the-badge&color=58A6FF&label=Visitors" alt="Profile views" />
 
 </div>
 
@@ -94,7 +94,7 @@ const jaazib = {
 
 <div align="center">
 
-**Want to build something together?** Reach me at [jtariq@uwaterloo.ca](mailto:jtariq@uwaterloo.ca) or on [LinkedIn](https://www.linkedin.com/in/jaazibtariq/).
+**Want to build something together?** Reach me at [jtariq@uwaterloo.ca](mailto:jtariq@uwaterloo.ca) or on [LinkedIn](https://www.linkedin.com/in/jaazib/).
 
 <sub>This repo also holds the source for <a href="https://www.jaazibtariq.com">jaazibtariq.com</a>.</sub>
 
