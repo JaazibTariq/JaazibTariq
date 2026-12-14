@@ -1,20 +1,101 @@
-<h1 align="center">Hi 👋, I'm Jaazib</h1>
-<h3 align="center">Computer Engineering Student @ The University of Waterloo</h3>
+<div align="center">
 
-- 🔭 I’m currently working on **[SellStatic](https://www.sellstatic.com/)* - An AI Marketing platform*
+<a href="https://www.jaazibtariq.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Jaazib+%F0%9F%91%8B;Member+of+Technical+Staff+%40+8090;Computer+Engineering+%40+Waterloo;Building+with+AI+agents+and+MCP" alt="Hi, I'm Jaazib" />
+</a>
 
-- 🌱 I’m currently learning **Machine Learning and Web3**
+<br/>
 
-- 👨‍💻 All of my projects are available at [https://www.jaazibtariq.com/](https://www.jaazibtariq.com/)
+<a href="https://www.jaazibtariq.com"><img src="https://img.shields.io/badge/jaazibtariq.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a> <a href="https://www.linkedin.com/in/jaazibtariq/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:jtariq@uwaterloo.ca"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <img src="https://komarev.com/ghpvc/?username=JaazibTariq&style=for-the-badge&color=58A6FF&label=Visitors" alt="Profile views" />
 
-- 📫 How to reach me **jtariq@uwaterloo.ca**
+</div>
 
-- ⚡ Fun fact **I have previous experience at a startup!**
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/jaazibtariq/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/jaazibtariq/" height="30" width="40" /></a>
-</p>
+## 👨‍💻 About
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+I'm a software engineer and Computer Engineering student at the **University of Waterloo**. Right now I'm a **Member of Technical Staff at [8090](https://www.8090.ai)**, working on Software Factory, an AI-native platform for building software. Before that I did two co-ops at **Super.com** and spent two years as a Software Engineer at **SellStatic**, an AI marketing startup.
+
+Lately I've been building agent tooling: MCP servers, Claude integrations, and full-stack apps on Next.js and Postgres.
+
+```ts
+const jaazib = {
+  role:      "Member of Technical Staff @ 8090",
+  school:    "Computer Engineering @ University of Waterloo",
+  building:  ["AI agents", "MCP servers", "Next.js apps"],
+  stack:     ["TypeScript", "Python", "React / Next.js", "Postgres", "C++"],
+  openTo:    "interesting problems and good conversations",
+};
+```
+
+<br/>
+
+## 🚀 What I'm building
+
+| Project | What it is | Stack |
+|---|---|---|
+| **macro-mcp** | A meal and macro tracker you use through Claude. An MCP server backed by Postgres: Claude reads nutrition labels from photos and talks you through logging; the server stores foods, recipes, logs, goals, and group leaderboards. | Python · MCP · Postgres |
+| **crew** | Small-group fitness accountability. Weekly shared goals, a Hevy-style workout logger with PR detection, a MyFitnessPal-style food diary with barcode scanning, and a crew board to nudge whoever's gone quiet. | Next.js 16 · Tailwind v4 · Drizzle · Better Auth |
+| **[VaultLine](https://github.com/JaazibTariq/VaultLine)** | Distributed, AES-256 encrypted key-value store. Nodes form a peer-to-peer network over a gossip protocol, serve SET/GET/DELETE over TCP, and encrypt every stored value with OpenSSL. | C++17 · OpenSSL · CMake |
+
+<details>
+<summary><b>🏆 Hackathons and earlier projects</b> (click to expand)</summary>
+<br/>
+
+| Project | Description |
+|---|---|
+| **[Typing Tussle](https://devpost.com/software/3-1-ratio)** 🥇 Rhythm Hacks winner | Turn-based typing battler built with Python and Pygame |
+| **[Capital Quest](https://devpost.com/software/idk-mng58v)** | 3D game that teaches finance, investing, the stock market, and real estate |
+| **[Mesh AI](https://github.com/jaedonvisva/mesh)** | AI-powered connection tool for software engineers looking to collaborate |
+| **CodeClashers** | Competitive coding platform with real-time matches and an AI-curated problem bank |
+| **SnakeAI** | Deep Q-Learning agent that teaches itself to play Snake |
+
+</details>
+
+<br/>
+
+## 🧰 Stack
+
+<div align="center">
+
+**Languages**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,py,cpp,java,c&theme=dark" alt="Languages" /></a>
+
+**Frontend & Backend**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,flask&theme=dark" alt="Frameworks" /></a>
+
+**Data, Infra & Tools**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,docker,aws,vercel,git,linux&theme=dark" alt="Infra" /></a>
+
+</div>
+
+<br/>
+
+## 💼 Experience
+
+<details open>
+<summary><b>Timeline</b></summary>
+<br/>
+
+| When | Where | Role |
+|---|---|---|
+| Sep 2026 – Present | **[8090](https://www.8090.ai)** | Member of Technical Staff |
+| Jan 2026 – Apr 2026 | **[Super.com](https://www.super.com)** | Software Engineering Intern, Core Earnings |
+| May 2025 – Sep 2025 | **[Super.com](https://www.super.com)** | Software Engineering Intern, Travel |
+| Jun 2024 – Sep 2026 | **[SellStatic](https://www.sellstatic.com)** | Software Engineer |
+| Aug 2024 – Dec 2024 | **[MAX](https://onemax.org)** | Frontend Engineering Intern |
+
+</details>
+
+<br/>
+
+<div align="center">
+
+**Want to build something together?** Reach me at [jtariq@uwaterloo.ca](mailto:jtariq@uwaterloo.ca) or on [LinkedIn](https://www.linkedin.com/in/jaazibtariq/).
+
+<sub>This repo also holds the source for <a href="https://www.jaazibtariq.com">jaazibtariq.com</a>.</sub>
+
+</div>
