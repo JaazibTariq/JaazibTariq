@@ -32,7 +32,7 @@ export const experiences = [
     id: 1,
     company: "8090",
     role: "Member of Technical Staff",
-    dateRange: "Sep 2026 – Present",
+    dateRange: "Sep 2026 – Dec 2026",
     url: "https://www.8090.ai",
     description: null,
   },
