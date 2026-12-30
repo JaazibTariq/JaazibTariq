@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://www.jaazibtariq.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Jaazib+%F0%9F%91%8B;Member+of+Technical+Staff+%40+8090;Computer+Engineering+%40+Waterloo;Building+with+AI+agents+and+MCP" alt="Hi, I'm Jaazib" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Jaazib+%F0%9F%91%8B;Previously+%40+8090;Computer+Engineering+%40+Waterloo;Building+with+AI+agents+and+MCP" alt="Hi, I'm Jaazib" />
 </a>
 
 <br/>
@@ -14,17 +14,17 @@
 
 ## 👨‍💻 About
 
-I'm a software engineer and Computer Engineering student at the **University of Waterloo**. Right now I'm a **Member of Technical Staff at [8090](https://www.8090.ai)**, working on Software Factory, an AI-native platform for building software. Before that I did two co-ops at **Super.com** and spent two years as a Software Engineer at **SellStatic**, an AI marketing startup.
+I'm a software engineer and Computer Engineering student at the **University of Waterloo**. Most recently I was a **Member of Technical Staff at [8090](https://www.8090.ai)**, working on Software Factory, an AI-native platform for building software. Before that I did two co-ops at **Super.com** and spent two years as a Software Engineer at **SellStatic**, an AI marketing startup.
 
 Lately I've been building agent tooling: MCP servers, Claude integrations, and full-stack apps on Next.js and Postgres.
 
 ```ts
 const jaazib = {
-  role:      "Member of Technical Staff @ 8090",
-  school:    "Computer Engineering @ University of Waterloo",
-  building:  ["AI agents", "MCP servers", "Next.js apps"],
-  stack:     ["TypeScript", "Python", "React / Next.js", "Postgres", "C++"],
-  openTo:    "interesting problems and good conversations",
+  previously: "Member of Technical Staff @ 8090",
+  school:     "Computer Engineering @ University of Waterloo",
+  building:   ["AI agents", "MCP servers", "Next.js apps"],
+  stack:      ["TypeScript", "Python", "React / Next.js", "Postgres", "C++"],
+  openTo:     "interesting problems and good conversations",
 };
 ```
 
@@ -82,7 +82,7 @@ const jaazib = {
 
 | When | Where | Role |
 |---|---|---|
-| Sep 2026 – Present | **[8090](https://www.8090.ai)** | Member of Technical Staff |
+| Sep 2026 – Dec 2026 | **[8090](https://www.8090.ai)** | Member of Technical Staff |
 | Jan 2026 – Apr 2026 | **[Super.com](https://www.super.com)** | Software Engineering Intern, Core Earnings |
 | May 2025 – Sep 2025 | **[Super.com](https://www.super.com)** | Software Engineering Intern, Travel |
 | Jun 2024 – Sep 2026 | **[SellStatic](https://www.sellstatic.com)** | Software Engineer |
